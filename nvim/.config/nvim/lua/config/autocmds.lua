@@ -8,3 +8,5 @@
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
 
 vim.opt.mouse = ""
+vim.opt.number = true
+vim.opt.relativenumber = false

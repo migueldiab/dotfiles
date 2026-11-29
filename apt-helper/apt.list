@@ -88,6 +88,7 @@ libxkbcommon-dev
 linux-headers-amd64 
 lm-sensors 
 lsd
+lshw
 luarocks
 make
 mesa-vulkan-drivers 
@@ -96,7 +97,6 @@ net-tools
 netbase
 nfs-server
 nftables
-ntfs-3g
 nvidia-open
 nvtop
 papirus-icon-theme
@@ -146,3 +146,4 @@ wireplumber
 wlr-randr
 xarchiver
 xwayland
+zathura
