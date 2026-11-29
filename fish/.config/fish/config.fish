@@ -7,6 +7,7 @@ if status is-interactive
     alias l='lsd'
     alias vi='nvim'
     alias cat='batcat'
+    alias bat='batcat'
 
     # GIT Aliases
     alias gs='git status'
@@ -22,3 +23,6 @@ set -gx WGPU_BACKEND gl
 
 # Hermes Agent command
 fish_add_path "$HOME/.local/bin"
+
+# Ruby gem executables
+fish_add_path "$HOME/.local/share/gem/ruby/3.3.0/bin"
