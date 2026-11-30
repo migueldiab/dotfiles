@@ -3,3 +3,8 @@
 .AppleDouble
 Thumbs.db
 Thumbs.db:encryptable
+fonts/.local/share/fish/
+fonts/.local/share/nvim/
+fonts/.local/state/
+nvim/.config/nvim/lazy-lock.json
+
