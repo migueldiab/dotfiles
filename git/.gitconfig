@@ -9,3 +9,15 @@ email = migueldiab@gmail.com
 	autoSetupRemote = true
 [pull]
 	rebase = true
+[fetch]
+	prune = true
+[rebase]
+	autoStash = true
+[diff]
+	algorithm = histogram
+[merge]
+	conflictstyle = zdiff3
+[branch]
+	sort = -committerdate
+[core]
+	autocrlf = input

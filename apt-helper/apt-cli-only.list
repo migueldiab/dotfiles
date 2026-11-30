@@ -5,6 +5,8 @@ alsa-utils
 alsamixergui
 apt-utils
 bat
+brightness-udev
+brightnessctl 
 bsdutils
 btop
 build-essential
@@ -26,6 +28,7 @@ dosfstools
 dpkg
 e2fsprogs
 eject
+elinks
 evtest
 fancontrol
 fastfetch
