@@ -126,6 +126,7 @@ tasksel
 thunar
 thunar-archive-plugin 
 tig
+tlp
 tmux
 tree
 tree-sitter-cli

@@ -101,6 +101,7 @@ tar
 task-ssh-server
 tasksel
 tig
+tlp
 tmux
 tree
 tree-sitter-cli
