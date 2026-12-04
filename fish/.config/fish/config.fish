@@ -19,7 +19,7 @@ if status is-interactive
     alias gd='git diff'
     alias gcm='git commit -m'
     alias gp='git push'
-    alias pull='git stash && git checkout main && git fetch origin && git pull origin main && git stash pop'
+    alias pull='git stash && git checkout main && git fetch origin && git pull origin main && git stash list'
 end
 
 set -gx WGPU_BACKEND gl
