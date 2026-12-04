@@ -1,13 +1,13 @@
 7zip
 acl
 acpid
+alsamixergui
 alsa-tools
 alsa-utils
-alsamixergui
 apt-utils
 bat
-brightness-udev
 brightnessctl 
+brightness-udev
 bsdutils
 btop
 build-essential
@@ -46,6 +46,7 @@ grep
 gvfs
 gzip
 ifupdown
+info
 iputils-ping
 less
 libclang-dev
@@ -69,8 +70,8 @@ lsd
 lshw
 luarocks
 make
-net-tools
 netbase
+net-tools
 nfs-server
 nftables
 nvtop
@@ -96,11 +97,11 @@ sqv
 stow
 sudo
 systemd
-tango-icon-theme
 tailspin
+tango-icon-theme
 tar
-task-ssh-server
 tasksel
+task-ssh-server
 tig
 tlp
 tmux

@@ -6,8 +6,11 @@ if status is-interactive
     alias ld='lsd -ltrha'
     alias l='lsd'
     alias vi='nvim'
+
+    # better program alternatives
     alias cat='batcat'
     alias bat='batcat'
+    alias man='info'
 
     # GIT Aliases
     alias gs='git status'
