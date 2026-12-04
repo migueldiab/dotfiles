@@ -1,5 +1,7 @@
 7zip
 acl
+acpi
+acpi_listen
 acpid
 alsamixergui
 alsa-tools
