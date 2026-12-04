@@ -1,7 +1,6 @@
 alacritty 
 copyq
 elementary-xfce-icon-theme
-elpa-ligature
 ffmpeg
 firefox-esr
 flatpak
@@ -32,6 +31,5 @@ xdotool
 xfonts-base 
 xinit
 xorg
-xserver
 xserver-xorg
 zathura
