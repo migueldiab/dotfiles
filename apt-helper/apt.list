@@ -26,7 +26,6 @@ linux-headers-amd64
 lm-sensors
 pipewire-audio
 qt6-wayland
-rpcbind
 swaybg
 thunar
 thunar-archive-plugin
