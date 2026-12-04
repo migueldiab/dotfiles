@@ -658,7 +658,7 @@ binds {
     Ctrl+Space { spawn "env" "WGPU_BACKEND=gl" "/usr/bin/raffi"; }
 
     Mod+E { spawn "thunar"; }
-    Ctrl+Shift+P { spawn "keepassxc"; }
+    Ctrl+Alt+Shift+P { spawn "keepassxc"; }
     Ctrl+Shift+Escape { spawn "alacritty" "-e" "btop"; }
     Ctrl+Shift+V { spawn "copyq" "show"; }
 }

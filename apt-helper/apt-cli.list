@@ -45,6 +45,7 @@ gnupg
 grep
 gvfs
 gzip
+hdparm
 ifupdown
 info
 iputils-ping
