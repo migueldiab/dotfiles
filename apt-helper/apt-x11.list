@@ -10,10 +10,11 @@ fonts-jetbrains-mono
 fonts-jetbrains-mono-web
 fonts-powerline
 greetd
-i3 
+i3
+i3lock
 joystick
 keepassxc
-kitty 
+kitty
 libpango1.0-dev
 libxcb-composite0-dev
 libxcb-cursor-dev

@@ -22,12 +22,15 @@ curl
 dash
 debconf
 debconf-i18n
+debhelper
 debian-archive-keyring
 debianutils
+devscripts
 dhcpcd-base
 diffutils
 dosfstools
 dpkg
+dpkg-dev
 e2fsprogs
 eject
 elinks
@@ -80,6 +83,7 @@ nvtop
 papirus-icon-theme
 passwd
 pavucontrol
+pbuilder
 pipewire
 pipewire-audio 
 pipewire-pulse
