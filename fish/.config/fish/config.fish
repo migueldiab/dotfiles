@@ -20,6 +20,8 @@ if status is-interactive
     alias gcm='git commit -m'
     alias gp='git push'
     alias pull='git stash && git checkout main && git fetch origin && git pull origin main && git stash list'
+
+    alias python='python3'
 end
 
 set -gx WGPU_BACKEND gl

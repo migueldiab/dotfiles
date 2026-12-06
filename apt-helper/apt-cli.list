@@ -87,8 +87,11 @@ pbuilder
 pipewire
 pipewire-audio 
 pipewire-pulse
+pipx
 pkg-config
 psmisc
+python3-pip
+python3-venv
 restic
 ripgrep
 rpcbind 

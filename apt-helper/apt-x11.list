@@ -5,6 +5,7 @@ ffmpeg
 firefox-esr
 flatpak
 flatpak-xdg-utils
+fonts-dejavu-core
 fonts-font-awesome
 fonts-jetbrains-mono
 fonts-jetbrains-mono-web
@@ -16,6 +17,7 @@ joystick
 keepassxc
 kitty
 libpango1.0-dev
+libtsm4/trixie-backports
 libxcb-composite0-dev
 libxcb-cursor-dev
 libxcb-render-util0-dev
