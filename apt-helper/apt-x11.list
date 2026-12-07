@@ -17,7 +17,6 @@ joystick
 keepassxc
 kitty
 libpango1.0-dev
-libtsm4/trixie-backports
 libxcb-composite0-dev
 libxcb-cursor-dev
 libxcb-render-util0-dev

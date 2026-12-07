@@ -68,6 +68,7 @@ libpipewire-0.3-dev
 libseat-dev
 libssl-dev
 libsystemd-dev
+libtsm4/trixie-backports
 libudev-dev
 linux-headers-amd64 
 lm-sensors 
