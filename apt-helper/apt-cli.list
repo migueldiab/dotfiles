@@ -7,6 +7,7 @@ alsa-tools
 alsa-utils
 apt-utils
 bat
+bridge-utils
 brightnessctl 
 brightness-udev
 bsdutils
@@ -119,6 +120,7 @@ tree
 tree-sitter-cli
 tzdata
 unzip
+upower
 usbutils
 util-linux
 wget
