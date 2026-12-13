@@ -5,6 +5,7 @@ elementary-xfce-icon-theme
 elpa-ligature
 ffmpeg
 firefox-esr
+firmware-iwlwifi
 flatpak
 flatpak-xdg-utils
 fonts-font-awesome
@@ -35,5 +36,6 @@ waybar
 wayland-protocols
 wayland-utils
 wireplumber
+wpasupplicant
 xwayland
 zathura

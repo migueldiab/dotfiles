@@ -108,6 +108,7 @@ sqv
 stow
 sudo
 systemd
+systemd-timesyncd
 tailspin
 tango-icon-theme
 tar
