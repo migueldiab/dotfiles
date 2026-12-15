@@ -20,6 +20,7 @@ if status is-interactive
     alias gcm='git commit -m'
     alias gp='git push'
     alias pull='git stash && git checkout main && git fetch origin && git pull origin main && git stash list'
+    alias soft-reset='git reset --soft $(git merge-base main HEAD)'
 
     alias python='python3'
 end
@@ -31,3 +32,10 @@ fish_add_path "$HOME/.local/bin"
 
 # Ruby gem executables
 fish_add_path "$HOME/.local/share/gem/ruby/3.3.0/bin"
+
+# Qwen Code PATH block begin
+set -gx PATH '/home/madrax/src/dotfiles/fonts/.local/bin' $PATH
+# Qwen Code PATH block end
+
+# opencode
+fish_add_path /home/madrax/.opencode/bin
