@@ -39,3 +39,5 @@ set -gx PATH '/home/madrax/.local/bin' $PATH
 
 # opencode
 fish_add_path /home/madrax/.opencode/bin
+
+source ~/.env
