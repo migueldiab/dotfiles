@@ -11,8 +11,8 @@ fonts-jetbrains-mono
 fonts-jetbrains-mono-web
 fonts-powerline
 greetd
+gvfs-backends
 i3
-i3lock
 joystick
 keepassxc
 kitty
@@ -21,6 +21,7 @@ libxcb-composite0-dev
 libxcb-cursor-dev
 libxcb-render-util0-dev
 libxkbcommon-dev
+lxpolkit
 playerctl
 smartmontools
 thunar
