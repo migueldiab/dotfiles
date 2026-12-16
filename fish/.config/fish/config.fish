@@ -34,7 +34,7 @@ fish_add_path "$HOME/.local/bin"
 fish_add_path "$HOME/.local/share/gem/ruby/3.3.0/bin"
 
 # Qwen Code PATH block begin
-set -gx PATH '/home/madrax/src/dotfiles/fonts/.local/bin' $PATH
+set -gx PATH '/home/madrax/.local/bin' $PATH
 # Qwen Code PATH block end
 
 # opencode

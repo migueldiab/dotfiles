@@ -33,6 +33,7 @@ def linux_CLI_essentials
 end
 
 def linux_basics
+  flatpak 'com.github.neithern.g4music'
   return unless OS.linux?
 end
 
