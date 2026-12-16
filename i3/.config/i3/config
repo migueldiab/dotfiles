@@ -254,3 +254,5 @@ bindsym Ctrl+Shift+V exec copyq show
 bindsym Ctrl+Alt+Shift+P exec keepassxc
 bindsym $mod+P exec keepassxc
 bindsym $mod+E exec thunar
+bindsym $mod+M exec flatpak run com.github.neithern.g4music 
+
