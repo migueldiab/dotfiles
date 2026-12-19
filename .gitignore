@@ -11,6 +11,9 @@ fonts/.local
 *.log
 *.log.old
 
+lnxlink.yaml
+btop.conf
+discovery_registry.json
 
 nvim/.config/nvim/lazy-lock.json
 btop/.config/btop/btop.conf

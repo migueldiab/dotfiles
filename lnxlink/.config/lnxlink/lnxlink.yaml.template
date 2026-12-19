@@ -1,0 +1,101 @@
+mqtt:
+  transport: mqtt
+  prefix: lnxlink
+  clientId: `{hostname}`
+  server: 192.168.1.21
+  port: 1883
+  auth:
+    user: mosquito
+    pass: {MQTT Encrypted Password} 
+    tls: false
+    tls_allow_insecure: false
+    keyfile: ''
+    certfile: ''
+    ca_certs: ''
+  discovery:
+    enabled: true
+    prefix: homeassistant
+  lwt:
+    enabled: true
+    qos: 1
+  clear_on_off: true
+  homeassistant:
+    url: ''
+    token: ''
+    timeout: 20
+    verify_ssl: true
+    subscribe_commands: true
+update_interval: 5
+update_on_change: false
+modules: null
+custom_modules: null
+exclude:
+- audio_select
+- beacondb
+- boot_select
+- brightness
+- fingerprint
+- fullscreen
+- gpio
+- gpu
+- idle
+- inference_time
+- ir_remote
+- keep_alive
+- keyboard_hotkeys
+- media
+- mouse
+- notify
+- restful
+- screenshot
+- keyboard
+- speech_recognition
+- systemd
+- screen_onoff
+- webcam
+- wol
+- xdg_open
+- active_window
+- clipboard
+- docker
+- steam
+- gamepad
+settings:
+  bash:
+    allow_any_command: false
+    expose: []
+  clipboard:
+    monitor_enabled: false
+  disk_io:
+    include_disks: []
+    exclude_disks: []
+  disk_usage:
+    include_disks: []
+    exclude_disks: []
+    detailed_info: false
+  docker:
+    include: []
+    exclude: []
+    check_update: 24
+    expose_controls: true
+    base_url: ''
+  interfaces:
+    include: []
+    exclude:
+    - veth
+  mounts:
+    autocheck: false
+    directories: []
+  network:
+    split_interfaces: false
+    include: []
+    exclude: []
+  shutdown:
+    command: ''
+    command_timeout: 120
+  statistics:
+    url: https://analyzer.bkbilly.workers.dev
+    uuid: 4555416939374096afb3d58f0ffdc1d6
+  battery:
+    include_batteries: []
+    exclude_batteries: []

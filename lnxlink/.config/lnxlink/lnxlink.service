@@ -1,0 +1,14 @@
+[Unit]
+Description=LNXlink
+After=network-online.target graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=5
+
+ExecStart=/home/madrax/.local/bin/lnxlink -c /home/madrax/.config/lnxlink/lnxlink.yaml
+
+[Install]
+WantedBy=graphical-session.target
