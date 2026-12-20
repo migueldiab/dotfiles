@@ -23,6 +23,7 @@ libxcb-cursor-dev
 libxcb-render-util0-dev
 libxkbcommon-dev
 lxpolkit
+mate-calc
 playerctl
 smartmontools
 thunar

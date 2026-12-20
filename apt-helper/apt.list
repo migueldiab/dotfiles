@@ -25,6 +25,7 @@ libxcb-render-util0-dev
 libxkbcommon-dev
 linux-headers-amd64
 lm-sensors
+mate-calc
 pipewire-audio
 qt6-wayland
 swaybg
