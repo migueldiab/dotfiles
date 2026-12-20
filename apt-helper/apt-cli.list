@@ -47,6 +47,7 @@ gcc
 gh
 git
 gnupg
+golang
 grep
 gvfs
 gzip
@@ -121,6 +122,7 @@ tmux
 tree
 tree-sitter-cli
 tzdata
+ufw
 unzip
 upower
 usbutils
