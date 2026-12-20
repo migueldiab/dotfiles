@@ -1,11 +1,7 @@
 feh
-fonts-dejavu-core
-gvfs-backends
 i3
 kitty
 lxpolkit
-playerctl
-smartmontools
 x11-common
 xdotool
 xfonts-base
