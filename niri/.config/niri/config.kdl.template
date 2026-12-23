@@ -17,9 +17,10 @@ input {
             // from org.freedesktop.locale1. You can control these using
             // localectl set-x11-keymap.
         }
-	  track-layout "global"
+
+        track-layout "global"
         // Enable numlock on startup, omitting this setting disables it.
-        numlock
+        // numlock
     }
 
     // Next sections include libinput settings.
@@ -79,17 +80,17 @@ input {
 //     transform "normal"
 //     position x=0 y=0
 // }
-output "LVDS-1" {
-  off
-}
-output "HDMI-A-1" {
+// output "LVDS-1" {
+//  off
+// }
+// output "HDMI-A-1" {
 //    // off
 //    // Run `niri msg outputs` while inside a niri instance to list all outputs and their modes.
-    mode "1920x1080@60.000"
-    scale 1
+//    mode "1920x1080@60.000"
+//    scale 1
 //    transform "normal"
 //    position x=3840 y=0
-}
+//}
 
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
