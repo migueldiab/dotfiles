@@ -8,3 +8,7 @@ blur=true
 [font]
 normal= { family = "monospace", style = "Regular" }
 
+[keyboard]
+bindings = [
+  { key = "H", mods = "Control|Shift", action = "Paste" },
+]

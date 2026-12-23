@@ -33,7 +33,7 @@ input {
         // dwtp
         // drag false
         // drag-lock
-        natural-scroll
+        // natural-scroll
         // accel-speed 0.2
         // accel-profile "flat"
         // scroll-method "two-finger"
@@ -84,6 +84,10 @@ input {
 //  off
 // }
 // output "HDMI-A-1" {
+//output "LVDS-1" {
+//  off
+//}
+//output "HDMI-A-1" {
 //    // off
 //    // Run `niri msg outputs` while inside a niri instance to list all outputs and their modes.
 //    mode "1920x1080@60.000"
@@ -631,8 +635,8 @@ binds {
     Mod+Shift+Equal { set-window-height "+10%"; }
 
     // Move the focused window between the floating and the tiling layout.
-    Mod+V       { toggle-window-floating; }
-    Mod+Shift+V { switch-focus-between-floating-and-tiling; }
+    Mod+Shift+D       { toggle-window-floating; }
+    // Mod+Ctrl+V { switch-focus-between-floating-and-tiling; }
 
     // Toggle tabbed column display mode.
     // Windows in this column will appear as vertical tabs,
@@ -676,6 +680,7 @@ binds {
     Ctrl+Alt+Shift+P { spawn "keepassxc"; }
     Ctrl+Shift+Escape { spawn "alacritty" "-e" "btop"; }
     Ctrl+Shift+V { spawn "copyq" "show"; }
+    Ctrl+Shift+P { spawn "copyq" "paste"; }
 }
 
 environment {
