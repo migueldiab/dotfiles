@@ -260,3 +260,5 @@ bindsym $mod+P exec keepassxc
 bindsym $mod+E exec thunar
 bindsym $mod+M exec flatpak run com.github.neithern.g4music 
 
+bindsym Ctrl+Shift+F9 exec flameshot gui
+

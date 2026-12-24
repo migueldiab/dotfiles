@@ -1,10 +1,12 @@
 alacritty
 alsamixergui
+aria2
 baobab
 copyq
 elementary-xfce-icon-theme
 ffmpeg
 firefox-esr
+flameshot
 flatpak
 flatpak-xdg-utils
 fonts-dejavu-core
@@ -33,6 +35,7 @@ playerctl
 tango-icon-theme
 thunar
 thunar-archive-plugin
+transmission
 tuigreet
 vlc
 xarchiver
