@@ -6,6 +6,7 @@ libwayland-dev
 qtwayland5
 qt6-wayland
 swaybg
+swayimg
 waybar
 wayland-protocols
 wayland-utils

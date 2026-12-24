@@ -1,0 +1,15 @@
+[Default Applications]
+image/jpeg=swayimg.desktop
+image/png=swayimg.desktop
+image/gif=swayimg.desktop
+image/webp=swayimg.desktop
+image/bmp=swayimg.desktop
+image/tiff=swayimg.desktop
+image/svg+xml=swayimg.desktop
+image/avif=swayimg.desktop
+image/heif=swayimg.desktop
+image/jxl=swayimg.desktop
+
+[Added Associations]
+image/jpeg=swayimg.desktop;
+image/png=swayimg.desktop;
