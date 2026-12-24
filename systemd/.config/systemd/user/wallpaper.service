@@ -1,0 +1,8 @@
+[Unit]
+Description=Rotate Niri wallpaper
+
+[Service]
+Type=oneshot
+KillMode=process
+ExecStart=/home/madrax/.local/bin/cycle-wallpaper.sh
+

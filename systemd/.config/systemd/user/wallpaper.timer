@@ -1,0 +1,10 @@
+[Unit]
+Description=Rotate Niri wallpaper periodically
+
+[Timer]
+OnStartupSec=1
+OnUnitActiveSec=5m
+
+[Install]
+WantedBy=timers.target
+
