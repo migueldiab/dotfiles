@@ -87,13 +87,16 @@ input {
 //output "LVDS-1" {
 //  off
 //}
-//output "HDMI-A-1" {
+// output "HDMI-A-4" {
 //    // off
 //    // Run `niri msg outputs` while inside a niri instance to list all outputs and their modes.
 //    mode "1920x1080@60.000"
-//    scale 1
+//    scale 2
 //    transform "normal"
 //    position x=3840 y=0
+// }
+//debug {
+//  render-drm-device "/dev/dri/renderD129"
 //}
 
 // Settings that influence how windows are positioned and sized.
@@ -315,6 +318,7 @@ window-rule {
 window-rule {
     match app-id="^Alacritty$"
     draw-border-with-background false
+    opacity 0.97
     background-effect {
         blur true
         // xray false // Uncomment to blur windows behind Alacritty instead of just the wallpaper
@@ -340,6 +344,14 @@ window-rule {
 
     // Use this instead if you want them visible on third-party screenshot tools.
     // block-out-from "screencast"
+}
+
+window-rule {
+    match is-active=false
+    opacity 0.93
+    background-effect {
+      blur true
+    }
 }
 
 // Example: enable rounded corners for all windows.

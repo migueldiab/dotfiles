@@ -9,7 +9,9 @@ image/svg+xml=swayimg.desktop
 image/avif=swayimg.desktop
 image/heif=swayimg.desktop
 image/jxl=swayimg.desktop
+text/plain=sublime_text.desktop
 
 [Added Associations]
 image/jpeg=swayimg.desktop;
 image/png=swayimg.desktop;
+text/plain=sublime_text.desktop;nvim.desktop;
