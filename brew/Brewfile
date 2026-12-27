@@ -60,6 +60,7 @@ def mac_CLI_essentials
   brew 'mas'
   brew 'lsd'
   brew 'fish'
+  cask 'kitty'
 end
 
 
