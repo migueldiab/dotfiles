@@ -4,4 +4,8 @@ squirrel:
   icon: disk
   description: "Squirrel Disk Usage"
   ifexist: /home/madrax/.local/bin/squirreldisk
+kitty:
+  binary: kitty
+  icon: kitty
+  description: Kitty terminal
 

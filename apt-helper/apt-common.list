@@ -14,11 +14,13 @@ fonts-font-awesome
 fonts-jetbrains-mono
 fonts-jetbrains-mono-web
 fonts-powerline
+fzf
 greetd
 gvfs
 gvfs-backends
 joystick
 keepassxc
+kitty
 libdisplay-info-dev
 libegl1-mesa-dev
 libgbm-dev
