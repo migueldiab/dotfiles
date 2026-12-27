@@ -31,6 +31,7 @@ libxcb-cursor-dev
 libxcb-render-util0-dev
 libxkbcommon-dev
 mate-calc
+nwg-look
 papirus-icon-theme
 pavucontrol
 playerctl
@@ -42,3 +43,18 @@ tuigreet
 vlc
 xarchiver
 zathura
+arc-theme 
+orchis-gtk-theme 
+breeze-gtk-theme 
+yaru-theme-gtk 
+blackbird-gtk-theme 
+darkcold-gtk-theme 
+darkmint-gtk-theme 
+darkblood-gtk-theme 
+darkfire-gtk-theme 
+greybird-gtk-theme 
+bluebird-gtk-theme 
+numix-gtk-theme 
+papirus-icon-theme 
+numix-icon-theme 
+lxappearance
