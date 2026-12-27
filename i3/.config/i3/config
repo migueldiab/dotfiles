@@ -251,7 +251,8 @@ exec --no-startup-id xset -dpms
 exec --no-startup-id xset s noblank
 
 # start a terminal
-bindsym $mod+Return exec alacritty
+bindsym $mod+Return exec kitty
+bindsym $mod+T exec alacritty
 bindsym $mod+B exec firefox
 bindsym Ctrl+Shift+V exec copyq show
 bindsym $mod+Ctrl+Shift+P exec keepassxc
