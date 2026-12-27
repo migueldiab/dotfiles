@@ -1,17 +1,17 @@
 [Default Applications]
-image/jpeg=swayimg.desktop
-image/png=swayimg.desktop
-image/gif=swayimg.desktop
-image/webp=swayimg.desktop
-image/bmp=swayimg.desktop
-image/tiff=swayimg.desktop
-image/svg+xml=swayimg.desktop
-image/avif=swayimg.desktop
-image/heif=swayimg.desktop
-image/jxl=swayimg.desktop
+image/jpeg=feh.desktop
+image/png=feh.desktop
+image/gif=feh.desktop
+image/webp=feh.desktop
+image/bmp=feh.desktop
+image/tiff=feh.desktop
+image/svg+xml=feh.desktop
+image/avif=feh.desktop
+image/heif=feh.desktop
+image/jxl=feh.desktop
 text/plain=sublime_text.desktop
 
 [Added Associations]
-image/jpeg=swayimg.desktop;
-image/png=swayimg.desktop;
+image/jpeg=feh.desktop;
+image/png=feh.desktop;
 text/plain=sublime_text.desktop;nvim.desktop;
