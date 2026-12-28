@@ -12,9 +12,59 @@ copy_on_select yes
 # Tabs & layouts
 tab_bar_style powerline
 tab_powerline_style slanted
-enabled_layouts tall,stack,fat,grid
+#enabled_layouts tall,stack,fat,grid
+enabled_layouts splits
 
 # Shell & SSH/remote ergonomics
 # shell /bin/fish
 allow_remote_control no
 
+clipboard_control write-clipboard write-primary read-clipboard read-primary
+
+# BEGIN_KITTY_THEME
+# Doom Vibrant
+include current-theme.conf
+# END_KITTY_THEME
+
+map --new-mode leader --on-action end --on-unknown end ctrl+shift+a
+map --mode leader esc pop_keyboard_mode
+# map ctrl+a>ctrl+a send_key ctrl+a
+
+
+# Splits (matching common tmux bindings)
+map --mode leader v launch --location=vsplit --cwd=current
+map --mode leader \ launch --location=vsplit --cwd=current
+map --mode leader s launch --location=hsplit --cwd=current
+map --mode leader \" launch --location=hsplit --cwd=current
+map --mode leader % launch --location=vsplit --cwd=current
+
+# Navigate panes (Vim-style & arrows)
+map --mode leader h neighboring_window left
+map --mode leader j neighboring_window down
+map --mode leader k neighboring_window up
+map --mode leader l neighboring_window right
+map --mode leader left neighboring_window left
+map --mode leader down neighboring_window down
+map --mode leader up neighboring_window up
+map --mode leader right neighboring_window right
+
+# Zoom & close pane
+map --mode leader z toggle_layout stack
+map --mode leader x close_window
+
+# Tabs (tmux "windows")
+map --mode leader c new_tab_with_cwd
+map --mode leader p new_tab_with_cwd
+map ctrl+t new_tab_with_cwd
+map --mode leader n next_tab
+map --mode leader ctrl+shift+a next_tab
+map --mode leader p previous_tab
+map --mode leader ctrl+shift+b previous_tab
+map --mode leader , set_tab_title
+map --mode leader 1 goto_tab 1
+map --mode leader 2 goto_tab 2
+map --mode leader 3 goto_tab 3
+map --mode leader 4 goto_tab 4
+
+# Scrollback / copy mode (opens scrollback buffer in your pager/editor)
+map --mode leader [ show_scrollback
