@@ -103,7 +103,11 @@
       "format-icons": {
         "activated": "",
         "deactivated": ""
-      }
+      },
+      "exec": "~/.local/bin/theme-toggle.sh status",
+      "return-type": "json",
+      "signal": 8,
+      "on-click": "~/.local/bin/theme-toggle.sh toggle"
     },
     "tray": {
         // "icon-size": 21,
@@ -127,14 +131,14 @@
     },
     "temperature": {
         // "thermal-zone": 2,
-        // "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
+        "hwmon-path": "/sys/class/hwmon/hwmon4/temp1_input",
         "critical-threshold": 80,
         // "format-critical": "{temperatureC}°C {icon}",
         "format": "{temperatureC}°C {icon}",
         "format-icons": ["󰉬", "", "󰉪"]
     },
     "backlight": {
-        // "device": "acpi_video1",
+        "device": "nv_backlight",
         "format": "{percent}% {icon}",
         "format-icons": ["", "", "", "", "", "", "", "", ""],
         "min-brightness": 1
@@ -178,6 +182,14 @@
         },
         "on-click": "pavucontrol"
     },
+    "custom/theme": {
+      "format": "Scheme",
+      "exec": "~/.local/bin/theme-toggle.sh status",
+      "return-type": "json",
+      "interval": "once",
+      "signal": 8,
+      "on-click": "~/.local/bin/theme-toggle.sh toggle"
+    } ,
     "custom/media": {
       "format": "{icon} {text}",
       "return-type": "json",
@@ -201,13 +213,4 @@
         "suspend": "systemctl suspend",
         "hibernate": "systemctl hibernate"
       }
-    },
-    "custom/theme": {
-      "format": "{}",
-      "exec": "~/.local/bin/theme-toggle.sh status",
-      "return-type": "json",
-      "interval": "once",
-      "signal": 8,
-      "on-click": "~/.local/bin/theme-toggle.sh toggle"
-    }
-}
+    }}
