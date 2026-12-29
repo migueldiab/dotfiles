@@ -201,5 +201,13 @@
         "suspend": "systemctl suspend",
         "hibernate": "systemctl hibernate"
       }
+    },
+    "custom/theme": {
+      "format": "{}",
+      "exec": "~/.local/bin/theme-toggle.sh status",
+      "return-type": "json",
+      "interval": "once",
+      "signal": 8,
+      "on-click": "~/.local/bin/theme-toggle.sh toggle"
     }
 }
