@@ -87,6 +87,7 @@ pipewire-audio
 pipewire-pulse
 pipx
 pkg-config
+polkitd
 psmisc
 python3-pip
 python3-venv
