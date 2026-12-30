@@ -32,4 +32,6 @@ require("lazy").setup({
   install = { colorscheme = { "morning" } },
   checker = { enabled = true },
 })
+vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
+vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
 
