@@ -34,6 +34,7 @@ libxcb-render-util0-dev
 libxkbcommon-dev
 lxappearance
 mate-calc
+mpv
 nwg-look
 papirus-icon-theme
 pavucontrol
@@ -43,6 +44,7 @@ thunar
 thunar-archive-plugin
 transmission
 tuigreet
+vainfo
 vlc
 x11-xserver-utils
 xarchiver
