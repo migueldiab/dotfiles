@@ -15,6 +15,7 @@ fonts-jetbrains-mono
 fonts-jetbrains-mono-web
 fonts-powerline
 fzf
+gparted
 greetd
 gvfs
 gvfs-backends
@@ -30,6 +31,7 @@ libxcb-composite0-dev
 libxcb-cursor-dev
 libxcb-render-util0-dev
 libxkbcommon-dev
+lxappearance
 mate-calc
 nwg-look
 papirus-icon-theme
@@ -41,6 +43,7 @@ thunar-archive-plugin
 transmission
 tuigreet
 vlc
+x11-xserver-utils
 xarchiver
 xdg-desktop-portal
 xdg-desktop-portal-gtk
@@ -59,4 +62,3 @@ bluebird-gtk-theme
 numix-gtk-theme 
 papirus-icon-theme 
 numix-icon-theme 
-lxappearance
