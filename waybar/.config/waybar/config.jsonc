@@ -96,7 +96,10 @@
         "playing": ""
       },
       "tooltip-format": "MPD (connected)",
-      "tooltip-format-disconnected": "MPD (disconnected)"
+      "tooltip-format-disconnected": "MPD (disconnected)",
+      "server": "127.0.0.1",
+      "port": 6600,
+      "format": "{stateIcon} {artist} - {title}"
     },
     "idle_inhibitor": {
       "format": "{icon}",
