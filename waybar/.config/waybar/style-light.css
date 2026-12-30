@@ -19,6 +19,6 @@ window#waybar {
   color: #1e1e2e;
 }
 
-#clock, #battery, #network, #pulseaudio {
-  padding: 0 10px;
+#clock, #battery, #network, #pulseaudio, #cpu, #memory, #temperature {
+  padding: 0 5px;
 }

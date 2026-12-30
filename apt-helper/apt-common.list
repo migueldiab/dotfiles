@@ -2,6 +2,7 @@ alacritty
 alsamixergui
 aria2
 baobab
+cliphist
 copyq
 elementary-xfce-icon-theme
 ffmpeg
@@ -47,6 +48,7 @@ x11-xserver-utils
 xarchiver
 xdg-desktop-portal
 xdg-desktop-portal-gtk
+xdg-desktop-portal-wlr
 zathura
 arc-theme 
 orchis-gtk-theme 
