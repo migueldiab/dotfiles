@@ -21,3 +21,5 @@
 	sort = -committerdate
 [core]
 	autocrlf = input
+	fsmonitor = true
+	untrackedCache = true

@@ -1,3 +1,17 @@
+# 1. Pre-cache uname so Fish never spawns /usr/bin/uname
+set -g __fish_uname Darwin
+
+# 2. Override fish_vcs_prompt to do nothing automatically
+function fish_vcs_prompt
+end
+
+# 3. Create an on-demand command to check git branch/status when you want it
+function git_info --description 'Show git prompt info on demand'
+    fish_git_prompt " (%s)"
+    echo
+end
+
+
 if status is-interactive
     # Commands to run in interactive sessions can go here
     alias restow='stow -R -d ~/src/dotfiles/ -t ~/ . --adopt'
@@ -8,8 +22,7 @@ if status is-interactive
     alias vi='nvim'
 
     # better program alternatives
-    alias cat='batcat'
-    alias bat='batcat'
+    alias cat='bat'
     alias man='info'
 
     # GIT Aliases
@@ -38,6 +51,6 @@ set -gx PATH '/home/madrax/.local/bin' $PATH
 # Qwen Code PATH block end
 
 # opencode
-fish_add_path /home/madrax/.opencode/bin
+fish_add_path $HOME/.opencode/bin
 
 source ~/.env
