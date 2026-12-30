@@ -15,9 +15,10 @@ lnxlink.yaml
 btop.conf
 discovery_registry.json
 
-nvim/.config/nvim/lazy-lock.json
-btop/.config/btop/btop.conf
-niri/.config/niri/config.kdl
 alacritty/.config/alacritty/alacritty.toml
+btop/.config/btop/btop.conf
+fish/.config/fish/fish_variables
+niri/.config/niri/config.kdl
+nvim/.config/nvim/lazy-lock.json
 waybar/.config/waybar/config.jsonc
 opencode.json
