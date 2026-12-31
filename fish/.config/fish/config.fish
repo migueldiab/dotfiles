@@ -29,6 +29,14 @@ if status is-interactive
     alias cds='cd ~/src/sysconfig'
     alias cdsrv='cd /srv'
     alias cdw='cd /mnt/wedes'
+    
+    alias vif='vi ~/.config/fish/config.fish'
+    alias vik='vi ~/.config/kitty/kitty.conf'
+    alias vin='vi ~/.config/niri/config.kdl'
+    alias vit='vi ~/.tmux.conf'
+    alias viw='vi ~/.config/waybar/config.jsonc'
+
+    alias refish='source ~/.config/fish/config.fish'
 end
 
 if test (uname) = Linux
