@@ -39,18 +39,16 @@ if status is-interactive
 end
 
 set -gx WGPU_BACKEND gl
+if test (uname) != Darwin
+    # Hermes Agent command
+    # Qwen Code PATH block begin
+    fish_add_path "$HOME/.local/bin"
 
-# Hermes Agent command
-fish_add_path "$HOME/.local/bin"
+    # Ruby gem executables
+    fish_add_path "$HOME/.local/share/gem/ruby/3.3.0/bin"
 
-# Ruby gem executables
-fish_add_path "$HOME/.local/share/gem/ruby/3.3.0/bin"
-
-# Qwen Code PATH block begin
-set -gx PATH '/home/madrax/.local/bin' $PATH
-# Qwen Code PATH block end
-
-# opencode
-fish_add_path $HOME/.opencode/bin
+    # opencode
+    fish_add_path $HOME/.opencode/bin
+end
 
 source ~/.env
