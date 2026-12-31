@@ -42,6 +42,7 @@ fdisk
 findutils
 finit-plugins
 firmware-iwlwifi
+firmware-linux-free
 fish
 gcc
 gh
@@ -60,6 +61,7 @@ libclang-dev
 libdbus-1-dev
 libghc-alsa-core-dev
 libglib2.0-dev
+libimage-exiftool-perl
 libinput-dev
 libopenblas-dev
 libpipewire-0.3-dev
