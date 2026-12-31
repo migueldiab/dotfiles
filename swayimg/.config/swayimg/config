@@ -1,0 +1,10 @@
+[viewer]
+# Window background: hex color (#RRGGBB or #RRGGBBAA), "auto", "extend", or "mirror"
+window = #1e1e2e
+
+# Transparent image background: "grid" (default checkerboard) or hex color
+transparency = #1e1e2e
+
+[gallery]
+window = #1e1e2e
+
