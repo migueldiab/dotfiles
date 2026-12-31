@@ -36,6 +36,12 @@ if status is-interactive
     alias soft-reset='git reset --soft $(git merge-base main HEAD)'
 
     alias python='python3'
+
+    alias cdd='cd ~/src/dotfiles'
+    alias cds='cd ~/src/sysconfig'
+    alias cdsrv='cd /srv'
+    alias cdb='cd /mnt/book'
+    alias cdw='cd /mnt/wedes'
 end
 
 set -gx WGPU_BACKEND gl
