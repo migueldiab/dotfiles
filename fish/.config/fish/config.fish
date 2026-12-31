@@ -1,17 +1,3 @@
-# 1. Pre-cache uname so Fish never spawns /usr/bin/uname
-set -g __fish_uname Darwin
-
-# 2. Override fish_vcs_prompt to do nothing automatically
-function fish_vcs_prompt
-end
-
-# 3. Create an on-demand command to check git branch/status when you want it
-function git_info --description 'Show git prompt info on demand'
-    fish_git_prompt " (%s)"
-    echo
-end
-
-
 if status is-interactive
     # Commands to run in interactive sessions can go here
     alias restow='stow -R -d ~/src/dotfiles/ -t ~/ . --adopt'
@@ -45,17 +31,24 @@ if status is-interactive
     alias cdw='cd /mnt/wedes'
 end
 
-set -gx WGPU_BACKEND gl
-if test (uname) != Darwin
-    # Hermes Agent command
-    # Qwen Code PATH block begin
+if test (uname) = Linux
+    set -gx WGPU_BACKEND gl
     fish_add_path "$HOME/.local/bin"
-
-    # Ruby gem executables
     fish_add_path "$HOME/.local/share/gem/ruby/3.3.0/bin"
-
-    # opencode
     fish_add_path $HOME/.opencode/bin
+else
+    # 1. Pre-cache uname so Fish never spawns /usr/bin/uname
+    set -g __fish_uname Darwin
+
+    # 2. Override fish_vcs_prompt to do nothing automatically
+    function fish_vcs_prompt
+    end
+
+    # 3. Create an on-demand command to check git branch/status when you want it
+    function git_info --description 'Show git prompt info on demand'
+        fish_git_prompt " (%s)"
+        echo
+    end
 end
 
 source ~/.env
